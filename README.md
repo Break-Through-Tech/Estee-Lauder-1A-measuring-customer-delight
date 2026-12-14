@@ -54,6 +54,12 @@
 - Your AI Studio host company and the project objective and scope
 - The real-world significance of the problem and the potential impact of your work
 
+  This project and team was provided by Break Through Tech AI Program. Estee Lauder is a beauty and fragrance company. "The Estée Lauder Companies (ELC) is a global leader in prestige beauty. We manufacture, market, and sell high-quality skin care, makeup, fragrance, and hair care products, and serve as a steward of consumer-beloved luxury and prestige brands globally".
+  
+   The objective of the project is to analyze the performance of the digital AI scent advisor that was launched in the US to provide a recommendation on if Estee Lauder should launch the digital scent advisor into other global markets. We will analyze the performance by using causal inference to see the performance on revenue per session (RPS) with consideration of other factors that could affect it and compare the US RPS with a chosen control market. This is done on simulated weekly market data.
+
+  The real-world significance of the problem is finding the necessary data, making appropriate comparisons, and presenting our insights and recommendations in a business sense or technical sense; skills that are very useful and important in any company. The potential impact of our work is helping minimize risks/ problems with sales or improve it when making our recommendations and convincing executives by making appropriate calculations and translating the technical information to business importance.
+
 ---
 
 ## 📊 **Data Exploration**
@@ -64,6 +70,9 @@
 * Data exploration and preprocessing approaches
 * Insights from your Exploratory Data Analysis (EDA)
 * Challenges and assumptions when working with the dataset(s)
+
+You would be able to look at the data files for summary and more information on the data, including the data that was used. We examined the data by first reading the Data dictionary, then inspecting and cleaning it, such as looking for looking for duplicates or null spaces. We then explored it by looking at the different columns and figure out how to use the given information. We then visualized it by checking by graphing it. We found the pilot market, the US, and the launch date were marked by it's own column and that there were 7 markets. There is a revenue per session column and it equals to average order value multiplied by conversion rate; both are also dataset. The data was collected from 2025-2026, every Monday (weekly) and had weeks before and after the launch. We were able to make a graph the overall data but it didn't provide much insight. A challenge we had when working with the dataset was finding what initial insights we could get from the dataset and questions that could help us go to the next step of using the data in the project.
+
 
 **Potential visualizations to include:**
 
@@ -78,6 +87,8 @@
 * Model(s) used (e.g., CNN with transfer learning, regression models)
 * Feature selection and Hyperparameter tuning strategies
 * Training setup (e.g., % of data for training/validation, evaluation metric, baseline performance)
+
+
 
 
 ---
