@@ -88,7 +88,8 @@ You would be able to look at the data files for summary and more information on 
 * Feature selection and Hyperparameter tuning strategies
 * Training setup (e.g., % of data for training/validation, evaluation metric, baseline performance)
 
-
+ The model we chose was the Ordinary Linear Square (OLS) Regression model, a linear regression model that estimates the linear relationship between an independent variable and a dependent variable. Our project includes selecting features that could affect the revenue per session and important for the project, meaning selecting the pilot_market, post_launch, and pilot_market:post_launch when using our regression DiD model. We then increased the amount of features included in our two-way regression DiD model, by selecting market FE variable and week_start FE variable. Our final model included the previous features and anticipation, calculated by the pilot market == 1 and weeks_from_launch == 1 and 2 (2 weeks before launch), and concurrent marketing, selecting paid_media_index variable and promo_intensity variable. All of these variables are included so the model can isolate their effect on the RPS to show a more certain RPS with consideration of uncertainties. 
+ The training setup was based on the results from the model as there were some observations that we were supposed to look to to ensure we were implementing our model correctly, such as the P-value is less than or equal to 0.05, in which it means that it's significant, and the 95% confidence interval. Our CA would also critique us if this was not correct.
 
 
 ---
@@ -114,6 +115,8 @@ You would be able to look at the data files for summary and more information on 
 * What are some of the limitations of your model?
 * What would you do differently with more time/resources?
 * What additional datasets or techniques would you explore?
+
+* 
 
 ---
 
