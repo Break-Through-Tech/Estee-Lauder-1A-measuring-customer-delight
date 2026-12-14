@@ -10,12 +10,14 @@
 
 | Name             | GitHub Handle | Contribution                                                             |
 |------------------|---------------|--------------------------------------------------------------------------|
-| Taylor Nguyen    | @taylornguyen | Data exploration, visualization, overall project coordination            |
-| Jordan Ramirez   | @jramirez     | Data collection, exploratory data analysis (EDA), dataset documentation  |
-| Amina Hassan     | @aminahassan  | Data preprocessing, feature engineering, data validation                 |
-| Priya Mehta      | @pmehta       | Model selection, hyperparameter tuning, model training and optimization  |
-| Chris Park       | @chrispark    | Model evaluation, performance analysis, results interpretation           |
-Bailey Perillo
+| Ronjan Mian      | @RonjanMain   | Data exploration, visualization, overall project coordination            |
+| Michelle Mendez  | @jramirez     | Data collection, exploratory data analysis (EDA), dataset documentation  |
+| Bailey Perillo   | @baileyperillo| Data preprocessing, feature engineering, data validation                 |
+| Luis Saldana (CA)|               | Model selection, hyperparameter tuning, model training and optimization  |
+| Pradumna Gautam (Coach)|         | Model evaluation, performance analysis, results interpretation           |
+
+
+
 ---
 
 ## 🎯 **Project Highlights**
