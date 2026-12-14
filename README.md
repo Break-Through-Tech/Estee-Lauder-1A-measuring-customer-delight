@@ -10,11 +10,14 @@
 
 | Name             | GitHub Handle | Contribution                                                             |
 |------------------|---------------|--------------------------------------------------------------------------|
-| Ronjan Mian      | @RonjanMain   | Data exploration, visualization, overall project coordination            |
-| Michelle Mendez  | @jramirez     | Data collection, exploratory data analysis (EDA), dataset documentation  |
-| Bailey Perillo   | @baileyperillo| Data preprocessing, feature engineering, data validation                 |
-| Luis Saldana (CA)|               | Model selection, hyperparameter tuning, model training and optimization  |
-| Pradumna Gautam (Coach)|         | Model evaluation, performance analysis, results interpretation           |
+| Ronjan Mian      | @ronjanhusainmian| Data exploration, visualization, Data collection, exploratory data analysis (EDA), Data preprocessing, feature engineering, data validation, Model selection, model training and optimization, Model evaluation, performance analysis, results interpretation         |
+| Michelle Mendez  | @jramirez     |  Data exploration, visualization, Data collection, exploratory data analysis (EDA), Data preprocessing, feature engineering, data validation, Model selection, model training and optimization, Model evaluation, performance analysis, results interpretation |
+| Bailey Perillo   | @baileyperillo|  Data exploration, visualization, Data collection, exploratory data analysis (EDA), Data preprocessing, feature engineering, data validation, Model selection, model training and optimization, Model evaluation, performance analysis, results interpretation, overall project coordination               |
+| Luis Saldana (CA)| @les67        |  Teaching lectures, introducing milestones, critiquing insights and presentations |
+| Pradumna Gautam (Coach)|         |  Overseeing overall project progress, supporting in technical or teamwork issues          |
+
+
+ overall project coordination,  dataset documentation,
 
 
 
