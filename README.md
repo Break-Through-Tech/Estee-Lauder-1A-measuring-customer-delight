@@ -32,6 +32,12 @@
 - Generated actionable insights to inform business decisions at `[host company or stakeholders]`.
 - Implemented `[specific methodology]` to address industry constraints or expectations.
 
+- Developed a machine learning model using OLS regression to address whether the digital fragrance feature cause an increase of revenue per session (RPS) or did other factors at the same time increased the sales.
+- Achieved a certain result, demonstrating our techical process, evidence, certainty for Estee Lauder.
+- Generated actionable insights to inform business decisions at Estee Lauder.
+- Translate our technical insights into meaningful business impact for Estee Lauder.
+- Learned Affected Treatment Effect on the Treated, Difference in Differences, causal inference, and other methods used in a business and technical setting.
+  
 ---
 
 ## 👩🏽‍💻 **Setup and Installation**
@@ -43,6 +49,58 @@
 * How to set up the environment
 * How to access the dataset(s)
 * How to run the notebook or scripts
+
+**How to run the notebook or scripts** *(preferred to cloning repository)*
+**1. Open the Google Colab Jupyter Notebook.**
+   * If you are using the Jupyter Notebook used for this project, skip to step 3.
+**2. Import the dependencies.**
+ Do this by hovering body of the page and opening a coding box. These are the ones used for this project:
+   ```
+import os
+import pandas as pd
+import numpy as np
+import statsmodels.api as sm
+import matplotlib.pyplot as plt
+import seaborn as sns
+
+   ```
+**3. Import dataset.**
+   Download the market_week_data.csv from the github repository and upload it into your google Drive.
+ Mount Google Drive.
+ Run the following code in a code cell to connect Google Drive to Google Colab:
+ ```
+from google.colab import drive
+drive.mount('/content/drive')
+
+ ```
+Follow the prompts to authorize access to your Google Drive account.
+
+Locate the CSV File
+- Click the folder icon on the left sidebar of Google Colab.
+- Navigate to drive → MyDrive.
+- Locate market_week_data.csv.
+- Right-click the file and select Copy path.
+
+**4. Load the Dataset**
+
+Use Pandas to read the CSV file into a DataFrame:
+ ```
+ df = pd.read_csv('/content/drive/MyDrive/market_week_data.csv')
+ ```
+Replace the file path with the copied path if the dataset is stored in a different folder.
+
+**Verify the Dataset**
+Run the following code to display the first five rows and confirm that the dataset was successfully loaded:
+```
+df.head()
+
+```
+
+**How to clone the repository**
+1. On the github repository, click on the green button labeled "Code" above the files list and right of the "add file" button. From there should be a drop down menu, in which you could choose your way of cloning. The preferred way is to use the URL link.
+2. In your remote repository, go to the terminal, and find a appropriate place to find the repository.
+3. In the terminal, use the command 'git ' and paste your URL link.
+
 
 ---
 
@@ -109,7 +167,7 @@
 * How your model performed
 * Insights from evaluating model fairness
 
-  We found that, with the final chosen model, our final RPS lift estimation was +$.209 per session and a 95% confidence interval of [$0.144–$0.275]. Since estimation remained positive and the CI does not passes 0.05, it further concludes that this is statistically significant. We were also able to compare the results with our previous models and calculations, to see how much each uncertainty factor had affected the overall results.
+  We found that, with the final chosen model, our final RPS lift estimation was +$.209 per session and a 95% confidence interval of [$0.144–$0.275]. **This means that the digital feature caused an increase in the revenue per session**. Since estimation remained positive and the CI does not passes 0.05, it further concludes that this is statistically significant. We were also able to compare the results with our previous models and calculations, to see how much each uncertainty factor had affected the overall results.
 
 **Potential visualizations to include:**
 
