@@ -100,15 +100,18 @@ Replace the file path with the copied path if the dataset is stored in a differe
 Run the following code to display the first five rows and confirm that the dataset was successfully loaded:
 ```
 df.head()
-
 ```
 
 
 **How to clone the repository**
+
+
 1. On the github repository, click on the green button labeled "Code" above the files list and right of the "add file" button. From there should be a drop down menu, in which you could choose your way of cloning. The preferred way is to use the URL link.
 2. In your remote repository, go to the terminal, and find a appropriate place to find the repository.
-3. In the terminal, use the command 'git ' and paste your URL link.
-
+3. In the terminal, use the command:
+```
+ git "[github rep URL link]"
+```
 
 ---
 
