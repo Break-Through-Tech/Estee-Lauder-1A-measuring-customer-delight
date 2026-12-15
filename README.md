@@ -124,8 +124,10 @@ df.head()
 - The real-world significance of the problem and the potential impact of your work
 
   This project and team was provided by Break Through Tech AI Program. Estee Lauder is a beauty and fragrance company. "The Estée Lauder Companies (ELC) is a global leader in prestige beauty. We manufacture, market, and sell high-quality skin care, makeup, fragrance, and hair care products, and serve as a steward of consumer-beloved luxury and prestige brands globally".
+
+  The company had created a digital fragrance feature to help customers find a scent that they would like. They had launched the feature in the US and had tracked it's revenue per session (RPS) from before and after the launch, along with their other markets.
   
-   The objective of the project is to analyze the performance of the digital AI scent advisor that was launched in the US to provide a recommendation on if Estee Lauder should launch the digital scent advisor into other global markets. We will analyze the performance by using causal inference to see the performance on revenue per session (RPS) with consideration of other factors that could affect it and compare the US RPS with a chosen control market. This is done on simulated weekly market data.
+   The objective of the project is to analyze the performance of the digital AI scent advisor that was launched in the US to provide a recommendation on if Estee Lauder should launch the digital scent advisor into other global markets. We will analyze the performance by using causal inference to see the performance on revenue per session (RPS) with consideration of other factors that could affect it and compare the US RPS with a chosen control market. This is using causal inference. This is done on simulated weekly market data.
 
   The real-world significance of the problem is finding the necessary data, making appropriate comparisons, and presenting our insights and recommendations in a business sense or technical sense; skills that are very useful and important in any company. The potential impact of our work is helping minimize risks/ problems with sales or improve it when making our recommendations and convincing executives by making appropriate calculations and translating the technical information to business importance.
 
@@ -180,6 +182,8 @@ df.head()
 
   We found that, with the final chosen model, our final RPS lift estimation was +$.209 per session and a 95% confidence interval of [$0.144–$0.275]. **This means that the digital feature caused an increase in the revenue per session**. Since estimation remained positive and the CI does not passes 0.05, it further concludes that this is statistically significant. We were also able to compare the results with our previous models and calculations, to see how much each uncertainty factor had affected the overall results.
 
+ Due to our limitations in unmeasured confounders and the fact that the US is unlike other markets based on our data exploration, we recommend testing the feature in another market not similar to the US, before broader expansion. We should consider expanding slowly to reduce the risk of the uncertainties.
+
 **Potential visualizations to include:**
 
 * Confusion matrix, precision-recall curve, feature importance plot, prediction distribution, outputs from fairness or explainability tools
@@ -228,6 +232,6 @@ Thank your Challenge Advisor, host company representatives, TA, and others who s
 
 Thank you so much to our Challenge Advisor (CA), Luis Saldana, for teaching us and guiding us through the weeks of this exciting and difficult-sounding project, making our experience as a data scientists and with this project much smoother and more enjoyable.
 
-Thank you to our TA, Pradumna Gautam, for looking out for our group, reminding us of deadlines and feedback, offering technical and professional help and support when we needed it, and being genuinely invested in our work throughout the entire project. Our group is grateful to be supported by you.
+Thank you to our Studio Coach, Pradumna Gautam, for looking out for our group, reminding us of deadlines and feedback, offering technical and professional help and support when we needed it, and being genuinely invested in our work throughout the entire project. Our group is grateful to be supported by you.
 
-Thank you to Break Through Tech for matching us up as a group, for this project, and our mentors. This was truly an unforgettable experience that has helped us shape the way for our future careers using machine learning and data science.
+Thank you to Break Through Tech and their staff, for matching us up as a group, for this project, and our mentors. This was truly an unforgettable experience that has helped us shape the way for our future careers using machine learning and data science.
