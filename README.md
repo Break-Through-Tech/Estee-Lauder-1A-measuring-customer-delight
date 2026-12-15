@@ -32,6 +32,8 @@
 - Generated actionable insights to inform business decisions at `[host company or stakeholders]`.
 - Implemented `[specific methodology]` to address industry constraints or expectations.
 
+
+**Hightlights:**
 - Developed a machine learning model using OLS regression to address whether the digital fragrance feature cause an increase of revenue per session (RPS) or did other factors at the same time increased the sales.
 - Achieved a certain result, demonstrating our techical process, evidence, certainty for Estee Lauder.
 - Generated actionable insights to inform business decisions at Estee Lauder.
@@ -49,6 +51,7 @@
 * How to set up the environment
 * How to access the dataset(s)
 * How to run the notebook or scripts
+
 
 **How to run the notebook or scripts** *(preferred to cloning repository)*
 **1. Open the Google Colab Jupyter Notebook.**
@@ -95,6 +98,7 @@ Run the following code to display the first five rows and confirm that the datas
 df.head()
 
 ```
+
 
 **How to clone the repository**
 1. On the github repository, click on the green button labeled "Code" above the files list and right of the "add file" button. From there should be a drop down menu, in which you could choose your way of cloning. The preferred way is to use the URL link.
