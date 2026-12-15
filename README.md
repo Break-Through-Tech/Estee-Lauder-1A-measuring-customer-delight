@@ -54,8 +54,12 @@
 
 
 **How to run the notebook or scripts** *(preferred to cloning repository)*
+
+
 **1. Open the Google Colab Jupyter Notebook.**
    * If you are using the Jupyter Notebook used for this project, skip to step 3.
+
+     
 **2. Import the dependencies.**
  Do this by hovering body of the page and opening a coding box. These are the ones used for this project:
    ```
