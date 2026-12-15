@@ -225,3 +225,9 @@ Cite relevant papers, articles, or resources that supported your project.
 ## 🙏 **Acknowledgements** (Optional but encouraged)
 
 Thank your Challenge Advisor, host company representatives, TA, and others who supported your project.
+
+Thank you so much to our Challenge Advisor (CA), Luis Saldana, for teaching us and guiding us through the weeks of this exciting and difficult-sounding project, making our experience as a data scientists and with this project much smoother and more enjoyable.
+
+Thank you to our TA, Pradumna Gautam, for looking out for our group, reminding us of deadlines and feedback, offering technical and professional help and support when we needed it, and being genuinely invested in our work throughout the entire project. Our group is grateful to be supported by you.
+
+Thank you to Break Through Tech for matching us up as a group, for this project, and our mentors. This was truly an unforgettable experience that has helped us shape the way for our future careers using machine learning and data science.
