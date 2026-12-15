@@ -1,4 +1,4 @@
-# AI Studio Challenge Project Title
+# AI Studio Challenge Project Title - Estee Lauder 1A: Measuring Customer Delights
 
 > 💡 **Note for the team:** This is just a template. Update the above title with your AI Studio Challenge Project name. Remove all guidance notes and example text in this template and populate this README with your own content. You can work on this README throughout AI Studio, and get feedback from your AI Studio Coach and Challenge Advisor before finalizing it.  
 
@@ -71,7 +71,7 @@
 * Insights from your Exploratory Data Analysis (EDA)
 * Challenges and assumptions when working with the dataset(s)
 
-You would be able to look at the data files for summary and more information on the data, including the data that was used. We examined the data by first reading the Data dictionary, then inspecting and cleaning it, such as looking for looking for duplicates or null spaces. We then explored it by looking at the different columns and figure out how to use the given information. We then visualized it by checking by graphing it. We found the pilot market, the US, and the launch date were marked by it's own column and that there were 7 markets. There is a revenue per session column and it equals to average order value multiplied by conversion rate; both are also dataset. The data was collected from 2025-2026, every Monday (weekly) and had weeks before and after the launch. We were able to make a graph the overall data but it didn't provide much insight. A challenge we had when working with the dataset was finding what initial insights we could get from the dataset and questions that could help us go to the next step of using the data in the project.
+ You would be able to look at the data files for summary and more information on the data, including the data that was used. We examined the data by first reading the Data dictionary, then inspecting and cleaning it, such as looking for looking for duplicates or null spaces. We then explored it by looking at the different columns and figure out how to use the given information. We then visualized it by checking by graphing it. We found the pilot market, the US, and the launch date were marked by it's own column and that there were 7 markets. There is a revenue per session column and it equals to average order value multiplied by conversion rate; both are also dataset. The data was collected from 2025-2026, every Monday (weekly) and had weeks before and after the launch. We were able to make a graph the overall data but it didn't provide much insight. A challenge we had when working with the dataset was finding what initial insights we could get from the dataset and questions that could help us go to the next step of using the data in the project.
 
 
 **Potential visualizations to include:**
@@ -102,6 +102,8 @@ You would be able to look at the data files for summary and more information on 
 * How your model performed
 * Insights from evaluating model fairness
 
+  We found that, with the final chosen model, our final RPS lift estimation was +$.209 per session and a 95% confidence interval of [$0.144–$0.275]. Since estimation remained positive and the CI does not passes 0.05, it further concludes that this is statistically significant. We were also able to compare the results with our previous models and calculations, to see how much each uncertainty factor had affected the overall results.
+
 **Potential visualizations to include:**
 
 * Confusion matrix, precision-recall curve, feature importance plot, prediction distribution, outputs from fairness or explainability tools
@@ -116,7 +118,11 @@ You would be able to look at the data files for summary and more information on 
 * What would you do differently with more time/resources?
 * What additional datasets or techniques would you explore?
 
-* 
+  Some limitations of the model was that we could only account for variables that were available or could have been calculated using our dataset. What we can't account for are other unfound confounders that we had not anticipated or were not aware of, such as if there were celebrity endorsements or a redesign of the website during the collecting the data. Unmeasured confounders like these could have caused an RPS increase. We could also acknowledge that if we didn't have the appropriate control market, Canada, that didn't have very similar trends or if an event caused Canada market to differ significantly after the launch, the RPS estimation would have been at least overestimated because we are using the control market to act as if the US didn't receive digital feature.
+
+  If we had more time/ resource, we would have looked more into what causes RPS lift. Our CA offered additional work if time permitted about if a shareholder asks "Is the digital feature causing customers to buy more often, or encouraging customers to buy more expensive things?". This would determine whether the conversion rate or the average order value is what is driving the revenue lift, since both are used to calculate the the RPS. We would do this by using the same model but target each variable instead of RPS and comparing the results. So we would like to explore more into that option and explore other uncertainties. We could even examine further about our own findings about what specifically caused a certain effect, resulting in more validation. We would also like to possibly expand more on our speculative example from our business impact.
+
+ We would also consider learning different techniques for calculating. While we were given the idea of using Difference in differences, the Average Treatment Effect on the Treated (ATT), to calculate the performance, and we would definitely suggest to do so using a project like this, we are curious about other methods to measure or calculate, even if we don't know them.
 
 ---
 
