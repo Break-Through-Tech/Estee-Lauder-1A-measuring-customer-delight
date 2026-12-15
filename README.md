@@ -78,6 +78,13 @@
 
 * Plots, charts, heatmaps, feature visualizations, sample dataset images
 
+**Revenue Per Session Over Time Initial Diagram**
+<img width="717" height="350" alt="Screenshot 2026-12-15 at 3 33 00 AM" src="https://github.com/user-attachments/assets/49e78d6f-98a9-49c2-ae7b-52dea9abc9ea" />
+
+**Quantifying Rate of Change of the Revenue Per Session**
+<img width="630" height="265" alt="Screenshot 2026-12-15 at 3 44 58 AM" src="https://github.com/user-attachments/assets/b7cd5cfd-a62f-4cca-aff0-c21b2a4f9407" />
+
+
 ---
 
 ## 🧠 **Model Development**
@@ -107,6 +114,10 @@
 **Potential visualizations to include:**
 
 * Confusion matrix, precision-recall curve, feature importance plot, prediction distribution, outputs from fairness or explainability tools
+
+**Result: Model Comparison Chart**
+<img width="696" height="331" alt="Screenshot 2026-12-15 at 3 34 30 AM" src="https://github.com/user-attachments/assets/e54a6ce1-c610-415e-b01e-149bd05c2ec3" />
+
 
 ---
 
